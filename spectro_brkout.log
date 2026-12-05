@@ -1,0 +1,99 @@
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(4): syntax error
+.save all
+      ^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(5): Expected device instantiation or directive here.
+.probe alli
+^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(6): Expected device instantiation or directive here.
+.probe p(C4)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(7): Expected device instantiation or directive here.
+.probe p(XU3)
+^^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(8): Expected device instantiation or directive here.
+.probe p(R3)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(9): Expected device instantiation or directive here.
+.probe p(C5)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(10): Expected device instantiation or directive here.
+.probe p(C1)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(11): Expected device instantiation or directive here.
+.probe p(C8)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(12): Expected device instantiation or directive here.
+.probe p(R6)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(13): Expected device instantiation or directive here.
+.probe p(C7)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(14): Expected device instantiation or directive here.
+.probe p(XU6)
+^^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(15): Expected device instantiation or directive here.
+.probe p(C13)
+^^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(16): Expected device instantiation or directive here.
+.probe p(C14)
+^^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(17): Expected device instantiation or directive here.
+.probe p(R5)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(18): Expected device instantiation or directive here.
+.probe p(R7)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(19): Expected device instantiation or directive here.
+.probe p(R9)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(20): Expected device instantiation or directive here.
+.probe p(R10)
+^^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(21): Expected device instantiation or directive here.
+.probe p(R8)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(22): Expected device instantiation or directive here.
+.probe p(C9)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(23): Expected device instantiation or directive here.
+.probe p(C10)
+^^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(24): Expected device instantiation or directive here.
+.probe p(XU5)
+^^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(25): Expected device instantiation or directive here.
+.probe p(C6)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(26): Expected device instantiation or directive here.
+.probe p(R4)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(27): Expected device instantiation or directive here.
+.probe p(C12)
+^^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(28): Expected device instantiation or directive here.
+.probe p(C11)
+^^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(29): Expected device instantiation or directive here.
+.probe p(R2)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(30): Expected device instantiation or directive here.
+.probe p(XU2)
+^^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(31): Expected device instantiation or directive here.
+.probe p(C2)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(32): Expected device instantiation or directive here.
+.probe p(C3)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(33): Expected device instantiation or directive here.
+.probe p(R1)
+^^^^^^^^^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(39): Expected nodes here.
+U1 __U1
+   ^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(47): Expected nodes here.
+J1 __J1
+   ^^^^
+C:\Users\owenj\OneDrive\Documents\KiCad\spectro_brkout\spectro_brkout.cir(59): Expected nodes here.
+U4 __U4
+   ^^^^
