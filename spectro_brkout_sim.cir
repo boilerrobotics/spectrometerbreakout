@@ -1,0 +1,72 @@
+.title KiCad schematic
+.include "C:/Users/owenj/OneDrive/Documents/KiCad/spectro_brkout/sim_models/OPA365-PSpiceFiles/SCHEMATIC1/TransientAnalysis/OPA365.lib"
+.include "C:/Users/owenj/OneDrive/Documents/KiCad/spectro_brkout/sim_models/REF3225_PSPICE_AIO/REF3225.LIB"
+.save all
+.probe alli
+.probe p(R7)
+.probe p(C10)
+.probe p(C5)
+.probe p(C16)
+.probe p(C15)
+.probe p(R4)
+.probe p(XU3)
+.probe p(C4)
+.probe p(R2)
+.probe p(R8)
+.probe p(C11)
+.probe p(R10)
+.probe p(R9)
+.probe p(R5)
+.probe p(R11)
+.probe p(C12)
+.probe p(R3)
+.probe p(C7)
+.probe p(R6)
+.probe p(XU5)
+.probe p(C8)
+.probe p(C1)
+.probe p(R1)
+.probe p(XU2)
+.probe p(C3)
+.probe p(C2)
+.probe p(XU6)
+.probe p(C6)
+R7 Net-_U5--_ Net-_U7-REF_ 10
+C10 GND Net-_U7-REF_ 47u
+U7 __U7
+TP4 __TP4
+TP3 __TP3
+TP7 __TP7
+C5 Net-_U7-+IN_ GND 1n
+C16 +3.3V GND 1u
+J2 __J2
+TP6 __TP6
+TP5 __TP5
+C15 GND +5V 10u
+R4 Net-_U7-+IN_ Net-_U3--_ 10
+XU3 Net-_U3-+_ Net-_U3--_ +5V GND Net-_U3--_ OPA365
+C4 +5V GND 100n
+R2 Net-_U2--_ Net-_U3-+_ 12k
+R8 /ADC_CS +3.3V 10k
+C11 GND Net-_U7-VDD_ 100n
+R10 GND /ST 10k
+R9 GND /CLK 10k
+R5 Net-_U7-VDD_ +3.3V 10
+R11 GND /ADC_SPI 10k
+C12 GND Net-_U7-VDD_ 10u
+R3 Net-_U3-+_ GND 10k
+C7 GND Net-_U5-+_ 2.2u
+R6 Net-_U6-OUT_F_ Net-_U5-+_ 10
+XU5 Net-_U5-+_ Net-_U5--_ +5V GND Net-_U5--_ OPA365
+C8 +5V GND 100n
+C1 +5V GND 100n
+U1 __U1
+TP1 __TP1
+R1 Net-_U1-VIDEO_ Net-_U2-+_ 50
+XU2 Net-_U2-+_ Net-_U2--_ +5V GND Net-_U2--_ OPA365
+TP2 __TP2
+C3 +5V GND 100n
+C2 Net-_U2-+_ GND 220p
+XU6 GND GND +5V +5V Net-_U6-OUT_F_ Net-_U6-OUT_F_ REF3225
+C6 +5V GND 470n
+.end
